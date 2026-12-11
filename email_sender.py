@@ -17,7 +17,7 @@ recipients_data = [
 # ==========================================================
 # 2. SENDER CONFIGURATION
 # ==========================================================
-SENDER_EMAIL = "utkarshdeore85@gmail.com"
+SENDER_EMAIL = os.getenv("SENDER_EMAIL", "your_email@gmail.com")
 # Use the 16-digit App Password generated from Google Account
 SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "YOUR_APP_PASSWORD_HERE")
 
@@ -64,4 +64,4 @@ def execute_email_automation():
 
 if __name__ == "__main__":
     execute_email_automation()
-    print("Execution Completed Sir")
+    print("Execution Completed.")
