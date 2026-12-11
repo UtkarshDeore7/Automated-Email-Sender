@@ -70,8 +70,7 @@ An automated bulk email distribution utility built in Python during my **Python 
 
 1. **Clone the repository:**
    `git clone https://github.com/UtkarshDeore7/Automated-Email-Sender.git && cd Automated-Email-Sender`
-2. **Configure environment variables:**
-   Copy `.env.example` to `.env` and add your sender email and Gmail App Password.
+2. Configure environment variables: Export SENDER_EMAIL and SENDER_PASSWORD in your terminal (see .env.example for the expected variable names).
 3. **Run the email dispatcher:**
    `python email_sender.py`
 
