@@ -16,7 +16,7 @@ An automated bulk email distribution utility built in Python during my **Python 
     [ Recipient List + .env Credentials ]
                      │
                      ▼
-        [ email_sender.py + python_utilities.py ]
+        [ email_sender.py ]
         • MIME Subject & Body Personalization
         • Scheduled Dispatch Delay
         • Connection & Delivery Exception Handling
