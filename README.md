@@ -38,7 +38,7 @@ An automated bulk email distribution utility built in Python during my **Python 
 
 ## Execution Proof
 
-<!-- Paste your existing ![Execution Proof](./assets/...) image line here -->
+![Terminal Execution Proof](./assets/execution_proof.png)
 
 ---
 
