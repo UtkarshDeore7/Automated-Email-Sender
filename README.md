@@ -60,7 +60,6 @@ An automated bulk email distribution utility built in Python during my **Python 
     │   ├── Utkarsh_Deore_Report.pdf
     │   └── Utkarsh_Manoj_Deore_Certificate.pdf
     ├── email_sender.py          # Core SMTP/TLS dispatch & MIME composition script
-    ├── python_utilities.py      # Helper routines for formatting & scheduling
     ├── .env.example             # Environment variable template (SMTP credentials)
     ├── .gitignore               # Git exclusion rules
     └── LICENSE                  # MIT License
